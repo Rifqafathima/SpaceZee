@@ -34,7 +34,7 @@ def findMedianSortedArrays(num1, num2):
 if __name__ == "__main__":
 
     num1 = [1, 3, 5, 10]
-    num2 = [2, 5, 6, 4, 9]
+    num2 = [2, 5, 6, 8, 9]
 
     result = findMedianSortedArrays(num1, num2)
     print("Median of the two  arrays is:", result)
